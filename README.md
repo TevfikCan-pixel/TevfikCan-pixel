@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=TevfikCan-pixel&label=Profile%20views&color=0e75b6&style=flat" alt="TevfikCan-pixel" />
 </p>
 
-<h1 align="center">Hi 👋, I'm TevfikCan-pixel</h1>
+<h1 align="center">Hi 👋, I'm TevfikCan</h1>
 <h3 align="center">A passionate Frontend Developer</h3>
 
 <p align="center">
